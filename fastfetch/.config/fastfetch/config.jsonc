@@ -1,0 +1,28 @@
+{
+  "logo": {
+    "source": "~/.config/fastfetch/seele.txt",
+    "type": "file",
+    "color": { "1": "magenta" },
+    "padding": { "top": 3, "left": 1, "right": 2 }
+  },
+  "modules": [
+    "title",
+    "separator",
+    { "type": "os",           "format": "{pretty-name}" },
+    "host",
+    "kernel",
+    "uptime",
+    { "type": "packages",     "format": "{all} paquetes" },
+    { "type": "display",      "format": "{width}x{height} @ {refresh-rate} Hz" },
+    "wm",
+    { "type": "icons",        "format": "{icons1}" },
+    "terminal",
+    { "type": "terminalfont", "key": "Font", "format": "{name} ({size}pt)" },
+    { "type": "cpu",          "format": "{name}" },
+    { "type": "gpu",          "format": "{name}" },
+    "memory",
+    { "type": "disk",         "format": "{size-used} / {size-total} ({size-percentage})" },
+    "break",
+    "colors"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "logo": {
+    "source": "~/.config/fastfetch/seele.txt",
+    "type": "file",
+    "color": { "1": "magenta" },
+    "padding": { "top": 3, "left": 2, "right": 4 }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "display",
+    "wm",
+    "icons",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "disk",
+    "break",
+    "colors"
+  ]
+}
